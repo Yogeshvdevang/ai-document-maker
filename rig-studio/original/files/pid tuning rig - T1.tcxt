@@ -1,0 +1,214 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{geometry}
+\usepackage{float}
+\geometry{margin=1in}
+\usepackage{subcaption}
+\usepackage{graphicx}
+\usepackage{setspace}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+\titleformat{\section}{\bfseries\large}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\bfseries}{\thesubsection}{0.5em}{}
+
+\setstretch{1.15}
+
+\begin{document}
+
+\begin{center}
+    \Large \textbf{Overview of Available Drone Test Rigs for Indoor Testing and Development}
+\end{center}
+
+\vspace{0.5cm}
+
+\section{Purpose of Test Rigs}
+
+Drone test rigs are used to perform safe, repeatable, and controlled testing of unmanned aerial vehicles prior to free-flight trials. These rigs reduce development risk, prevent hardware damage, and allow systematic tuning of propulsion and control systems during early-stage research and development.
+
+\vspace{0.3cm}
+
+\section{Identified Test Rig Categories}
+
+\subsection{PID Tuning Rig}
+
+\textbf{Purpose:}  
+Controlled thrust testing, PID tuning, and safe indoor evaluation of multirotor platforms.
+
+\textbf{Description:}  
+The PID tuning rig is a vertically constrained test platform designed to allow controlled evaluation of multirotor drones under indoor conditions. The drone is mounted on a sliding carriage attached to a rigid vertical column, which restricts motion to the vertical axis while preventing lateral translation and yaw rotation. This configuration enables safe thrust generation and control testing without the risk associated with free flight.
+
+The adjustable height of the telescopic column allows the rig to accommodate drones of varying sizes and weights. The rigid base structure ensures stability during high-thrust operation, while the constrained motion facilitates repeatable testing conditions.
+
+\textbf{What it Enables:}
+\begin{itemize}[noitemsep]
+    \item Vertical thrust testing under constrained conditions
+    \item Safe PID tuning of flight controllers
+    \item Indoor testing without free-flight risk
+    \item Repeatable performance evaluation across test runs
+\end{itemize}
+
+\textbf{Why it is Needed:}  
+This rig enables early-stage validation of propulsion and control systems in a controlled environment, significantly reducing the likelihood of crashes and hardware damage during development.
+
+\begin{figure}[H]
+    \centering
+
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{pid.png}
+        \caption{Front view}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{pid-1.png}
+        \caption{Side view}
+    \end{subfigure}
+
+    \caption{PID Tuning Rig}
+    \label{fig:telescopic}
+\end{figure}
+
+\noindent\textbf{Demonstration:} \\
+\href{https://www.youtube.com/shorts/6-YIdPsjBqY?si=pNattJvpMAbtfjH7}{PID Tuning Rig Demo Video}
+
+\section{Component Requirements and Procurement Alternatives}
+
+This section outlines the core components required to build the identified drone and motor test rigs. For each component category, acceptable alternatives are listed to ensure flexibility in sourcing and rapid prototyping.
+
+\subsection{Structural Components}
+
+\textbf{Primary Requirement:}
+\begin{itemize}[noitemsep]
+    \item Aluminum T-slot profiles (2020 / 2040 / 3030 depending on load)
+    \item Aluminum or steel mounting plates (4--6 mm thickness)
+    \item Standard T-nuts, bolts (M5/M6), washers, and locking nuts
+\end{itemize}
+
+\textbf{Alternatives:}
+\begin{itemize}[noitemsep]
+    \item Mild steel square tubes with drilled mounting holes
+    \item Laser-cut plywood or HDPE plates for early prototypes
+    \item Threaded inserts or welded nuts in place of T-nuts
+\end{itemize}
+
+\subsection{Motion and Constraint Components}
+
+\textbf{Primary Requirement:}
+\begin{itemize}[noitemsep]
+    \item Deep-groove ball bearings for pivot joints
+    \item Steel shafts or precision rods (8--12 mm diameter)
+    \item Hinges or pivot brackets for angular motion
+    \item Compression springs for damping or counterbalance
+\end{itemize}
+
+\textbf{Alternatives:}
+\begin{itemize}[noitemsep]
+    \item Bronze bushings or nylon sleeves instead of bearings
+    \item Threaded rods with lock nuts instead of smooth shafts
+    \item Heavy-duty door hinges for low-speed articulated motion
+    \item Rubber dampers or elastomer mounts instead of springs
+\end{itemize}
+
+\subsection{Load and Force Measurement Components}
+
+\textbf{Primary Requirement:}
+\begin{itemize}[noitemsep]
+    \item Load cell (single-point or S-type), rated at 1.5--2$\times$ expected thrust
+    \item Load cell amplifier or signal conditioning module
+    \item Mechanical hard stops to prevent overload
+\end{itemize}
+
+\textbf{Alternatives:}
+\begin{itemize}[noitemsep]
+    \item Industrial hanging scale integrated into the load path
+    \item Spring-based force estimation using known spring constants
+    \item Analog dial force gauges for non-digital measurement
+\end{itemize}
+
+\subsection{Electrical Power and Control Components}
+
+\textbf{Primary Requirement:}
+\begin{itemize}[noitemsep]
+    \item Adjustable bench power supply or high-current battery
+    \item BLDC motor electronic speed controller (ESC)
+    \item Throttle signal source (servo tester or microcontroller)
+    \item Emergency power cutoff switch
+\end{itemize}
+
+\textbf{Alternatives:}
+\begin{itemize}[noitemsep]
+    \item Fully charged LiPo battery with inline fuse
+    \item Manual potentiometer-based throttle control
+    \item Automotive-grade DC contactor as kill switch
+\end{itemize}
+
+\subsection{Instrumentation and Data Feedback}
+
+\textbf{Primary Requirement:}
+\begin{itemize}[noitemsep]
+    \item Digital display for thrust or load readout
+    \item Basic microcontroller for data capture (optional)
+    \item USB or serial interface for logging
+\end{itemize}
+
+\textbf{Alternatives:}
+\begin{itemize}[noitemsep]
+    \item Laptop-based monitoring via multimeter or DAQ
+    \item Analog panel meters
+    \item Manual logging during early testing phases
+\end{itemize}
+
+\subsection{Safety and Protection Components}
+
+\textbf{Primary Requirement:}
+\begin{itemize}[noitemsep]
+    \item Physical propeller guards or safety enclosure
+    \item Mechanical travel limits for moving parts
+    \item Electrical fuses and insulated wiring
+\end{itemize}
+
+\textbf{Alternatives:}
+\begin{itemize}[noitemsep]
+    \item Marked exclusion zones and transparent shields
+    \item Cable restraints to limit motion
+    \item Circuit breakers in place of fuses
+\end{itemize}
+
+\subsection{Applicability Across Test Rigs}
+
+The above components collectively support the construction of:
+\begin{itemize}[noitemsep]
+    \item BLDC motor thrust testing rigs
+    \item Articulated motor orientation rigs
+    \item Telescopic drone testing rigs
+    \item Digitally assisted telescopic testing platforms
+\end{itemize}
+
+\section{Submission Guidelines}
+
+\begin{itemize}
+    \item Ensure that the submission is complete and clearly presented in PDF format.
+    
+    \item The work must be entirely original and created by the candidate.
+    
+    \item Candidates using Autodesk Fusion 360 are requested to submit their design files in \textbf{.f3d or .f3z format}.
+    
+    \item Candidates using other CAD tools (such as SolidWorks or similar) are requested to submit their models in \textbf{STEP (.step / .stp) format} to ensure compatibility.
+    
+    \item All submissions should include both the \textbf{CAD design files} and a \textbf{PDF document} explaining the design, approach, and key decisions.
+    
+    \item Any submission found to be copied or sourced from external platforms will lead to disqualification and may result in a restriction of up to six months from reapplying.
+\end{itemize}
+
+\vspace{0.5cm}
+
+\noindent\rule{\textwidth}{0.4pt}
+
+\vspace{0.2cm}
+
+\noindent\textit{We are sharing this assignment as part of our evaluation process. We value clarity of thought, effort, and originality over complexity.}
+
+\end{document}

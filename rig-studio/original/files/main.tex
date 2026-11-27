@@ -1,0 +1,537 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{geometry}
+\usepackage{float}
+\geometry{margin=1in}
+\usepackage{subcaption}
+\usepackage{graphicx}
+
+\usepackage{setspace}
+\usepackage{enumitem}
+\usepackage{titlesec}
+
+\titleformat{\section}{\bfseries\large}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\bfseries}{\thesubsection}{0.5em}{}
+
+\setstretch{1.15}
+
+\begin{document}
+
+\begin{center}
+    \Large \textbf{Overview of Available Drone Test Rigs for Indoor Testing and Development}
+\end{center}
+
+\vspace{0.5cm}
+
+\section{Purpose of Test Rigs}
+
+Drone test rigs are used to perform safe, repeatable, and controlled testing of unmanned aerial vehicles prior to free-flight trials. These rigs reduce development risk, prevent hardware damage, and allow systematic tuning of propulsion and control systems during early-stage research and development.
+
+\vspace{0.3cm}
+
+\section{Identified Test Rig Categories}
+
+\subsection{PID Tuning Rig}
+
+\textbf{Purpose:}  
+Controlled thrust testing, PID tuning, and safe indoor evaluation of multirotor platforms.
+
+\textbf{Description:}  
+The PID tuning rig is a vertically constrained test platform designed to allow controlled evaluation of multirotor drones under indoor conditions. The drone is mounted on a sliding carriage attached to a rigid vertical column, which restricts motion to the vertical axis while preventing lateral translation and yaw rotation. This configuration enables safe thrust generation and control testing without the risk associated with free flight.
+
+The adjustable height of the telescopic column allows the rig to accommodate drones of varying sizes and weights. The rigid base structure ensures stability during high-thrust operation, while the constrained motion facilitates repeatable testing conditions.
+
+\textbf{What it Enables:}
+\begin{itemize}[noitemsep]
+    \item Vertical thrust testing under constrained conditions
+    \item Safe PID tuning of flight controllers
+    \item Indoor testing without free-flight risk
+    \item Repeatable performance evaluation across test runs
+\end{itemize}
+
+\textbf{Why it is Needed:}  
+This rig enables early-stage validation of propulsion and control systems in a controlled environment, significantly reducing the likelihood of crashes and hardware damage during development.
+
+\begin{figure}[H]
+    \centering
+
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{pid.png}
+        \caption{Front view}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{pid-1.png}
+        \caption{Side view}
+    \end{subfigure}
+
+    \caption{PID Tuning Rig}
+    \label{fig:telescopic}
+\end{figure}
+
+
+\subsection{Telescopic Drone Testing Rig}
+
+\textbf{Purpose:}  
+Controlled thrust testing, PID tuning, and indoor training.
+
+\textbf{Description:}  
+This rig consists of a telescopic vertical column mounted on a rigid aluminum profile base. The adjustable height allows testing of different drone sizes while maintaining vertical constraint. The structure provides sufficient stability for high-thrust indoor tests.
+
+\textbf{What it Enables:}
+\begin{itemize}[noitemsep]
+    \item Vertical thrust testing under constrained conditions
+    \item Safe PID tuning of flight controllers
+    \item Indoor training without free-flight risk
+    \item Adaptability for multiple drone configurations
+\end{itemize}
+
+\textbf{Why it is Needed:}  
+Allows early-stage tuning and validation of control systems while minimizing the risk of crashes and component damage.
+
+\begin{figure}[H]
+    \centering
+
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{1.png}
+        \caption{Rig View 1}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{2.png}
+        \caption{Rig View 2}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{3.png}
+        \caption{Rig View 3}
+    \end{subfigure}
+
+    \caption{Telescopic Drone Testing Rig}
+    \label{fig:telescopic}
+\end{figure}
+
+
+\vspace{0.3cm}
+
+\subsection{Tabletop Fixed Drone Testing Stand}
+
+\textbf{Purpose:}  
+Compact test setup for propulsion and orientation-based testing.
+
+\textbf{Description:}  
+This tabletop-mounted rig provides a fixed base with a telescopic arm and 360-degree rotational freedom. It is designed to accommodate drones of varying propeller sizes in a small indoor workspace.
+
+\textbf{What it Enables:}
+\begin{itemize}[noitemsep]
+    \item Orientation-based motor and ESC testing
+    \item Controlled roll, pitch, and yaw evaluation
+    \item Rapid diagnostics and calibration tasks
+\end{itemize}
+
+\textbf{Why it is Needed:}  
+Provides a low-footprint solution for quick testing and diagnostics without deploying larger test rigs.
+
+\begin{figure}[H]
+    \centering
+
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{download.png}
+        \caption{View 1}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{download (1).png}
+        \caption{View 2}
+    \end{subfigure}
+
+    \caption{Tabletop Drone Testing Rig}
+    \label{fig:telescopic}
+\end{figure}
+
+
+\vspace{0.3cm}
+
+\subsection{Digital Telescopic Testing Rig}
+
+\textbf{Purpose:}  
+Repeatable vertical positioning with basic digital feedback for quantitative testing.
+
+\textbf{Description:}  
+This rig uses a digitally controlled telescopic mechanism to adjust height with repeatable positioning. It can be integrated with basic sensors such as load cells or displacement sensors for data-assisted evaluation.
+
+\textbf{What it Enables:}
+\begin{itemize}[noitemsep]
+    \item Controlled and repeatable vertical movement
+    \item Thrust response and endurance testing
+    \item Basic data logging for comparative analysis
+\end{itemize}
+
+\textbf{Why it is Needed:}  
+Supports quantitative comparison between configurations during iterative development cycles.
+
+\vspace{0.3cm}
+
+\subsection{BLDC Motor Thrust Testing Rig}
+
+\textbf{Purpose:}  
+Standalone propulsion testing for BLDC motors and propellers.
+
+\textbf{Description:}  
+This rig is a fixed tabletop thrust testing setup designed specifically for BLDC motor and propeller evaluation. The motor is mounted on a rigid aluminum profile structure with controlled electrical input through a BLDC controller and voltage regulation system. The setup allows safe and repeatable thrust generation without mounting a full drone.
+
+\textbf{What it Enables:}
+\begin{itemize}[noitemsep]
+    \item Measurement of static thrust generated by individual motors
+    \item Evaluation of motor--propeller combinations
+    \item ESC and voltage input characterization
+    \item Detection of vibration, imbalance, and thermal issues
+\end{itemize}
+
+\textbf{Why it is Needed:}  
+Allows propulsion subsystem validation and comparison before integration onto a drone platform, reducing risk of in-flight propulsion failure.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.4\textwidth]{a.png}
+    \caption{BLDC Motor Thrust Testing Rig}
+    \label{fig:bldc}
+\end{figure}
+
+\subsection{Articulated Motor Orientation Test Rig}
+
+\textbf{Purpose:}  
+Evaluation of thrust vectoring behavior and motor response under varying orientation.
+
+\textbf{Description:}  
+This rig consists of a vertically mounted motor assembly attached to an articulated arm with a pivot joint. The arm allows controlled angular movement while counterweights or damping elements provide mechanical balance. The structure is built using aluminum profiles for rigidity and repeatability.
+
+\textbf{What it Enables:}
+\begin{itemize}[noitemsep]
+    \item Thrust testing at different angular orientations
+    \item Observation of torque-induced motion and reaction forces
+    \item Motor response analysis under off-axis loading
+    \item Validation of mounting stiffness and joint behavior
+\end{itemize}
+
+\textbf{Why it is Needed:}  
+Helps evaluate motor and propeller behavior beyond purely vertical thrust, which is critical for understanding real-flight dynamics and control coupling.
+
+\begin{figure}[H]
+    \centering
+
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{60ac95441dcf8.png}
+        \caption{View 1}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{66de6d5d9d540_.png}
+        \caption{View 2}
+    \end{subfigure}
+
+    \caption{Tabletop Drone Testing Rig}
+    \label{fig:tabletop}
+\end{figure}
+
+\subsection{PID Tuning Rig}
+
+\textbf{Purpose:}  
+Controlled tuning and validation of PID control parameters for multirotor drones under constrained multi-axis motion.
+
+\textbf{Description:}  
+The PID Tuning Rig is a mechanically constrained test platform designed to allow safe and repeatable tuning of multirotor flight control parameters without free flight. The drone is mounted at the center of a circular or gimbal-like frame that is supported by a rigid aluminum profile structure. This configuration permits controlled rotational motion about the roll, pitch, and yaw axes while restricting translational movement.
+
+The circular frame assembly enables the drone to respond naturally to control inputs, allowing the flight controller to be tuned under realistic dynamic conditions. The rigid outer frame provides structural stability and prevents uncontrolled motion, making the rig suitable for indoor laboratory environments.
+
+This setup is particularly effective for identifying oscillations, overshoot, steady-state errors, and coupling effects between control axes during PID tuning.
+
+\textbf{What it Enables:}
+\begin{itemize}[noitemsep]
+    \item Safe roll, pitch, and yaw PID tuning
+    \item Observation of control response and oscillations
+    \item Multi-axis dynamic behavior analysis
+    \item Indoor testing without free-flight risk
+\end{itemize}
+
+\textbf{Why it is Needed:}  
+PID tuning during free flight poses a high risk of crashes, especially during early development stages. This rig allows systematic tuning and validation of control gains in a controlled and repeatable manner, significantly reducing hardware damage and improving tuning efficiency.
+
+\begin{figure}[H]
+    \centering
+
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{manual.jpg}
+        \caption{PID tuning rig mounted on aluminum profile frame}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{Drone-Gimbal-Rig.jpg}
+        \caption{Multi-axis circular frame enabling constrained rotation}
+    \end{subfigure}
+
+    \caption{PID Tuning Rig for Multi-Axis Control Testing of Multirotor Drones}
+    \label{fig:pid_tuning_rig}
+\end{figure}
+
+\vspace{0.3cm}
+
+\subsection{Cyclic Rig}
+
+\textbf{Purpose:}  
+PID tuning and dynamic response evaluation of a single motor--propeller system under varying angular orientations.
+
+\textbf{Description:}  
+This rig consists of a single BLDC motor mounted on an articulated arm supported by a rigid aluminum T-slot frame. 
+The arm is free to rotate about a pivot joint, allowing the motor thrust vector to induce controlled angular motion. 
+Counterweights mounted on the base provide stability and adjustable inertial loading.  
+The setup enables observation of transient and steady-state behavior while the motor operates at different thrust levels.
+
+\textbf{What it Enables:}
+\begin{itemize}[noitemsep]
+    \item PID tuning of motor control loops under dynamic loading
+    \item Observation of thrust-induced angular acceleration and damping
+    \item Evaluation of controller stability and oscillatory behavior
+    \item Safe testing of high-speed propellers without free-flight
+\end{itemize}
+
+\textbf{Why it is Needed:}  
+This rig allows precise tuning of control parameters in a controlled environment, helping identify instability, overshoot, and response lag before integrating the motor into a full drone system.
+
+\begin{figure}[H]
+    \centering
+
+    % ---------- First Row (3 Images) ----------
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{c1.png}
+        \caption{Neutral Orientation}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{c2.png}
+        \caption{Initial Angular Deflection}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{c3.png}
+        \caption{Maximum Tilt Under Thrust}
+    \end{subfigure}
+
+    \vspace{0.3cm}
+
+    % ---------- Second Row (2 Images) ----------
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{c4.png}
+        \caption{Dynamic Response During Acceleration}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{c5.png}
+        \caption{Stabilized Operation After PID Tuning}
+    \end{subfigure}
+
+    \caption{Cyclic Tets Rig}
+    \label{fig:articulated_pid_rig}
+\end{figure}
+
+\subsection{FTT Gyro Test Rig}
+
+\textbf{Purpose:}  
+Validation and tuning of gyroscope-based attitude sensing and control response under constrained rotational motion.
+
+\textbf{Description:}  
+The FTT Gyro Test Rig is designed to evaluate the performance of onboard gyroscopes and attitude estimation algorithms without free-flight operation. The rig mechanically constrains the test unit while allowing controlled rotational motion about one or more axes. This enables safe excitation of angular rates and observation of sensor response, drift, and control-loop behavior.
+
+\textbf{What it Enables:}
+\begin{itemize}[noitemsep]
+    \item Gyroscope calibration and bias estimation
+    \item Verification of angular rate measurement accuracy
+    \item PID tuning for rotational control loops
+    \item Observation of transient and steady-state gyro response
+    \item Safe testing of control firmware updates
+\end{itemize}
+
+\textbf{Why it is Needed:}  
+Provides a controlled environment to validate inertial sensing and control performance before integration into full free-flight testing, reducing risk of instability and hardware damage.
+
+\begin{figure}[H]
+    \centering
+
+    % ---------- First Row ----------
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{fft1.png}
+        \caption{View 1}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{fft2.png}
+        \caption{View 2}
+    \end{subfigure}
+
+    \vspace{0.3cm}
+
+    % ---------- Second Row ----------
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{fft3.png}
+        \caption{View 3}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{Screenshot 2026-01-11 153651.png}
+        \caption{View 4}
+    \end{subfigure}
+
+    \caption{FTT Gyro Test Rig Under Different Operating Conditions}
+    \label{fig:ftt_gyro_4}
+\end{figure}
+
+
+\section{Component Requirements and Procurement Alternatives}
+
+This section outlines the core components required to build the identified drone and motor test rigs. For each component category, acceptable alternatives are listed to ensure flexibility in sourcing and rapid prototyping.
+
+\subsection{Structural Components}
+
+\textbf{Primary Requirement:}
+\begin{itemize}[noitemsep]
+    \item Aluminum T-slot profiles (2020 / 2040 / 3030 depending on load)
+    \item Aluminum or steel mounting plates (4--6 mm thickness)
+    \item Standard T-nuts, bolts (M5/M6), washers, and locking nuts
+\end{itemize}
+
+\textbf{Alternatives (if unavailable):}
+\begin{itemize}[noitemsep]
+    \item Mild steel square tubes with drilled mounting holes
+    \item Laser-cut plywood or HDPE plates for early prototypes
+    \item Threaded inserts or welded nuts in place of T-nuts
+\end{itemize}
+
+\vspace{0.3cm}
+
+\subsection{Motion and Constraint Components}
+
+\textbf{Primary Requirement:}
+\begin{itemize}[noitemsep]
+    \item Deep-groove ball bearings for pivot joints
+    \item Steel shafts or precision rods (8--12 mm diameter)
+    \item Hinges or pivot brackets for angular motion
+    \item Compression springs for damping or counterbalance
+\end{itemize}
+
+\textbf{Alternatives:}
+\begin{itemize}[noitemsep]
+    \item Bronze bushings or nylon sleeves instead of bearings
+    \item Threaded rods with lock nuts instead of smooth shafts
+    \item Heavy-duty door hinges for low-speed articulated motion
+    \item Rubber dampers or elastomer mounts instead of springs
+\end{itemize}
+
+\vspace{0.3cm}
+
+\subsection{Load and Force Measurement Components}
+
+\textbf{Primary Requirement:}
+\begin{itemize}[noitemsep]
+    \item Load cell (single-point or S-type), rated at 1.5--2$\times$ expected thrust
+    \item Load cell amplifier or signal conditioning module
+    \item Mechanical hard stops to prevent overload
+\end{itemize}
+
+\textbf{Alternatives:}
+\begin{itemize}[noitemsep]
+    \item Industrial hanging scale integrated into the load path
+    \item Spring-based force estimation using known spring constants
+    \item Analog dial force gauges for non-digital measurement
+\end{itemize}
+
+\vspace{0.3cm}
+
+\subsection{Electrical Power and Control Components}
+
+\textbf{Primary Requirement:}
+\begin{itemize}[noitemsep]
+    \item Adjustable bench power supply or high-current battery
+    \item BLDC motor electronic speed controller (ESC)
+    \item Throttle signal source (servo tester or microcontroller)
+    \item Emergency power cutoff switch
+\end{itemize}
+
+\textbf{Alternatives:}
+\begin{itemize}[noitemsep]
+    \item Fully charged LiPo battery with inline fuse
+    \item Manual potentiometer-based throttle control
+    \item Automotive-grade DC contactor as kill switch
+\end{itemize}
+
+\vspace{0.3cm}
+
+\subsection{Instrumentation and Data Feedback}
+
+\textbf{Primary Requirement:}
+\begin{itemize}[noitemsep]
+    \item Digital display for thrust or load readout
+    \item Basic microcontroller for data capture (optional)
+    \item USB or serial interface for logging
+\end{itemize}
+
+\textbf{Alternatives:}
+\begin{itemize}[noitemsep]
+    \item Laptop-based monitoring via multimeter or DAQ
+    \item Analog panel meters
+    \item Manual logging during early testing phases
+\end{itemize}
+
+\vspace{0.3cm}
+
+\subsection{Safety and Protection Components}
+
+\textbf{Primary Requirement:}
+\begin{itemize}[noitemsep]
+    \item Physical propeller guards or safety enclosure
+    \item Mechanical travel limits for moving parts
+    \item Electrical fuses and insulated wiring
+\end{itemize}
+
+\textbf{Alternatives:}
+\begin{itemize}[noitemsep]
+    \item Marked exclusion zones and transparent shields
+    \item Cable restraints to limit motion
+    \item Circuit breakers in place of fuses
+\end{itemize}
+
+\vspace{0.3cm}
+
+\subsection{Applicability Across Test Rigs}
+
+The above components collectively support the construction of:
+\begin{itemize}[noitemsep]
+    \item BLDC motor thrust testing rigs
+    \item Articulated motor orientation rigs
+    \item Telescopic drone testing rigs
+    \item Digitally assisted telescopic testing platforms
+\end{itemize}
+
+The modular nature of the selected components enables reuse across multiple test configurations while allowing incremental upgrades as testing requirements evolve.
+
+
+\end{document}

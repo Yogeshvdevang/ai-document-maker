@@ -1,0 +1,354 @@
+\documentclass[11pt,a4paper]{article}
+
+% ============================================================
+% PACKAGES
+% ============================================================
+
+\usepackage[margin=1in]{geometry}
+\usepackage{float}
+\usepackage{subcaption}
+\usepackage{graphicx}
+\usepackage{setspace}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+% ============================================================
+% FORMATTING
+% ============================================================
+
+\titleformat{\section}
+{\bfseries\large}
+{\thesection.}
+{0.5em}
+{}
+
+\titleformat{\subsection}
+{\bfseries}
+{\thesubsection}
+{0.5em}
+{}
+
+\setstretch{1.15}
+
+\setlist[itemize]{
+    noitemsep,
+    topsep=4pt,
+    leftmargin=*
+}
+
+\begin{document}
+
+% ============================================================
+% TITLE
+% ============================================================
+
+\begin{center}
+    \Large
+    \textbf{Drone Test Rig Design and Evaluation Framework}
+\end{center}
+
+\vspace{0.5cm}
+
+
+% ============================================================
+% 1. PURPOSE OF TEST RIGS
+% ============================================================
+
+\section{Purpose of Test Rigs}
+
+Drone test rigs are used to perform safe, repeatable, and controlled
+testing of unmanned aerial vehicles and their subsystems prior to
+free-flight trials.
+
+These rigs reduce development risk, help prevent hardware damage, and
+allow systematic evaluation of propulsion, sensing, attitude estimation,
+and control systems during early-stage research and development.
+
+A properly designed test rig should constrain unwanted aircraft motion
+while allowing the required degree of movement for the intended test.
+
+The structure should also provide adequate rigidity, safety, accessibility,
+and repeatability for engineering evaluation.
+
+
+% ============================================================
+% 2. FTT GYRO TEST RIG
+% ============================================================
+
+\section{FTT Gyro Test Rig}
+
+
+% ------------------------------------------------------------
+% 2.1 PURPOSE
+% ------------------------------------------------------------
+
+\subsection{Purpose}
+
+The FTT Gyro Test Rig is intended for validation and tuning of
+gyroscope-based attitude sensing and rotational control response under
+mechanically constrained conditions.
+
+The rig allows the behaviour of the aircraft, flight controller, or
+other test unit to be observed without requiring unrestricted
+free-flight operation.
+
+
+% ------------------------------------------------------------
+% 2.2 DESCRIPTION
+% ------------------------------------------------------------
+
+\subsection{Description}
+
+The FTT Gyro Test Rig consists of a rigid outer structural frame,
+an inner rotating frame, a suitable rotational or pivot mechanism,
+and a mounting arrangement for securing the test unit.
+
+The main outer structure provides a stable mechanical reference and
+supports the rotating assembly.
+
+The inner frame is mechanically connected to the outer structure
+through a suitable pivot arrangement. This allows controlled angular
+movement while restricting unwanted translational motion.
+
+The test unit is mounted to the rotating frame so that its rotational
+response can be observed under controlled and repeatable conditions.
+
+Depending on the proposed design and intended test procedure, the rig
+may support rotation about one or more axes.
+
+The rotational mechanism should provide sufficiently smooth movement
+while minimizing unwanted mechanical play, structural deformation,
+and friction.
+
+Mechanical travel limits should prevent the rotating assembly from
+exceeding the intended angular range.
+
+Where required, angular position, angular rate, gyroscope data,
+attitude data, or other relevant parameters may be recorded using
+suitable instrumentation.
+
+
+% ------------------------------------------------------------
+% 2.3 WHAT IT ENABLES
+% ------------------------------------------------------------
+
+\subsection{What it Enables}
+
+\begin{itemize}
+
+    \item Controlled rotational testing of a drone or test unit
+
+    \item Gyroscope calibration and validation
+
+    \item Gyroscope bias observation and estimation
+
+    \item Verification of angular-rate measurement
+
+    \item Observation of aircraft rotational response
+
+    \item Evaluation of attitude-estimation behaviour
+
+    \item PID tuning for rotational control loops
+
+    \item Observation of oscillation, overshoot, and settling behaviour
+
+    \item Evaluation of control response under constrained conditions
+
+    \item Safe testing of flight-control firmware and parameter changes
+
+    \item Repeatable comparison between different control configurations
+
+\end{itemize}
+
+
+% ------------------------------------------------------------
+% 2.4 WHY IT IS NEEDED
+% ------------------------------------------------------------
+
+\subsection{Why it is Needed}
+
+Testing gyroscope-based sensing, attitude estimation, and rotational
+control directly during unrestricted free flight can introduce
+unnecessary risk, particularly during early-stage development and
+controller tuning.
+
+An unstable controller or incorrect sensor configuration may result
+in rapid aircraft rotation, oscillation, or loss of control.
+
+A mechanically constrained rotational test rig provides a controlled
+environment in which these responses can be evaluated repeatedly.
+
+The rig allows the aircraft or test unit to rotate about the required
+axis while preventing unrestricted translational movement.
+
+This provides engineers with a safer method of identifying sensor
+errors, control instability, excessive oscillation, response delays,
+and incorrect control parameters before proceeding to unrestricted
+flight testing.
+
+
+% ============================================================
+% REFERENCE IMAGES
+% ============================================================
+
+\begin{figure}[H]
+    \centering
+
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{fft1.png}
+        \caption{View 1}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{fft2.png}
+        \caption{View 2}
+    \end{subfigure}
+
+    \vspace{0.3cm}
+
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{fft3.png}
+        \caption{View 3}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.30\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]
+        {Screenshot 2026-01-11 153651.png}
+        \caption{View 4}
+    \end{subfigure}
+
+    \caption{FTT Gyro Test Rig Under Different Operating Conditions}
+    \label{fig:ftt_gyro_rig}
+\end{figure}
+
+
+% ============================================================
+% 3. COMPONENT AND DESIGN REQUIREMENTS
+% ============================================================
+
+\section{Component and Design Requirements}
+
+
+% ------------------------------------------------------------
+% 3.1 MAIN STRUCTURE
+% ------------------------------------------------------------
+
+\subsection{Main Structural Frame}
+
+\textbf{Primary Requirements:}
+
+\begin{itemize}
+
+    \item Aluminum T-slot extrusion profiles for the main outer frame
+
+    \item Suitable T-slot corner brackets or joining plates
+
+    \item T-nuts, bolts, washers, and locking hardware
+
+    \item Stable lower structural frame or base
+
+    \item Suitable cross-members for supporting the rotational assembly
+
+    \item Additional structural support or bracing where required
+
+\end{itemize}
+
+The candidate should select the appropriate T-slot extrusion size
+based on the overall rig dimensions, expected test-unit mass,
+dynamic loading, and required structural stiffness.
+
+The completed outer frame should remain sufficiently rigid during
+testing and should resist unwanted movement, twisting, excessive
+deflection, and vibration.
+
+The design should also provide sufficient clearance for the complete
+movement of the inner rotating assembly.
+
+
+% ------------------------------------------------------------
+% 3.2 INNER ROTATING FRAME
+% ------------------------------------------------------------
+
+\subsection{Inner Rotating Frame}
+
+\textbf{Primary Requirements:}
+
+\begin{itemize}
+
+    \item Rigid inner frame for supporting the test unit
+
+    \item Structural members suitable for the expected rotational loads
+
+    \item Secure connection between the inner frame and pivot mechanism
+
+    \item Sufficient clearance between the rotating frame and outer frame
+
+    \item Suitable attachment points for the test-unit mounting assembly
+
+    \item Appropriate joining and fastening hardware
+
+\end{itemize}
+
+The inner frame should remain structurally rigid while rotating about
+the intended axis.
+
+Its geometry should provide adequate clearance throughout the required angular range and should minimize unnecessary mass and rotational inertia where practical.
+
+% ============================================================
+% 8. SUBMISSION GUIDELINES
+% ============================================================
+
+\section{Submission Guidelines}
+
+\begin{itemize}
+
+    \item Ensure that the submission is complete and clearly presented
+    in PDF format.
+
+    \item The work must be entirely original and created by the candidate.
+
+    \item Candidates using Autodesk Fusion 360 are requested to submit
+    their design files in \textbf{.f3d} or \textbf{.f3z} format.
+
+    \item Candidates using other CAD tools such as SolidWorks, CATIA,
+    Creo, or similar software are requested to submit their models in
+    \textbf{STEP (.step / .stp)} format to ensure compatibility.
+
+    \item All submissions should include the complete CAD design files.
+
+    \item A PDF document explaining the design approach, component
+    selection, calculations, and major engineering decisions should
+    also be submitted.
+
+    \item The submitted CAD model should contain sufficient detail to
+    understand how the proposed system would be manufactured and assembled.
+
+    \item Any submission found to be copied or sourced from external
+    platforms will lead to disqualification and may result in a
+    restriction of up to six months from reapplying.
+
+\end{itemize}
+
+
+% ============================================================
+% FINAL NOTE
+% ============================================================
+
+\vspace{0.5cm}
+
+\noindent\rule{\textwidth}{0.4pt}
+
+\vspace{0.2cm}
+
+\noindent
+\textit{
+We value clarity of thought, engineering reasoning, effort,
+practicality, and originality over unnecessary complexity.
+}
+
+\end{document}

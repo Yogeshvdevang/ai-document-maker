@@ -1,0 +1,447 @@
+\documentclass[11pt,a4paper]{article}
+
+% ============================================================
+% PACKAGES
+% ============================================================
+
+\usepackage[margin=1in]{geometry}
+\usepackage{float}
+\usepackage{subcaption}
+\usepackage{graphicx}
+\usepackage{setspace}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+% ============================================================
+% FORMATTING
+% ============================================================
+
+\titleformat{\section}
+{\bfseries\large}
+{\thesection.}
+{0.5em}
+{}
+
+\titleformat{\subsection}
+{\bfseries}
+{\thesubsection}
+{0.5em}
+{}
+
+\setstretch{1.15}
+
+\setlist[itemize]{
+    noitemsep,
+    topsep=4pt,
+    leftmargin=*
+}
+
+\begin{document}
+
+% ============================================================
+% TITLE
+% ============================================================
+
+\begin{center}
+    \Large
+    \textbf{Drone Test Rig Design and Evaluation Framework}
+\end{center}
+
+\vspace{0.5cm}
+
+
+% ============================================================
+% 1. PURPOSE
+% ============================================================
+
+\section{Purpose of Test Rigs}
+
+Drone test rigs are used to perform safe, repeatable, and controlled testing of unmanned aerial vehicles and their subsystems prior to free-flight trials.
+
+These rigs reduce development risk, help prevent hardware damage, and allow systematic evaluation of propulsion, sensing, attitude response, and control systems during early-stage research and development.
+
+A properly designed test rig should constrain unwanted aircraft motion
+while allowing the required rotational degrees of freedom for the
+intended test.
+
+The rig should also provide adequate structural rigidity, clearance,
+safety, accessibility, and repeatability for engineering evaluation.
+
+
+% ============================================================
+% 2. PID TUNING RIG
+% ============================================================
+
+\section{PID Tuning Rig}
+
+
+\subsection{Purpose}
+
+The PID Tuning Rig is intended for controlled tuning and validation of
+multirotor flight-control parameters under mechanically constrained
+multi-axis motion.
+
+The rig allows the rotational response of the aircraft to be observed
+without requiring unrestricted free-flight operation.
+
+
+\subsection{Description}
+
+The PID Tuning Rig consists primarily of a rigid outer structural
+frame, a multi-axis circular or gimbal-like rotating assembly, a
+central drone mounting arrangement, and suitable rotational joints.
+
+The outer structure provides a stable mechanical reference and supports
+the complete rotating assembly.
+
+The drone is mounted within the inner rotating structure. The rotating
+mechanism allows the aircraft to respond to control inputs about the
+required rotational axes while restricting unwanted translational
+movement.
+
+The rotational assembly should provide sufficiently smooth movement
+with minimal unwanted friction, binding, structural deformation, and
+mechanical play.
+
+The geometry of the rotating structure should provide sufficient
+clearance for the aircraft, propellers, structural members, wiring,
+and other components throughout the intended rotational range.
+
+Mechanical travel limits should be incorporated where required to
+prevent excessive rotation or collision between moving and stationary
+components.
+
+The rig can be used to observe oscillation, overshoot, settling
+behaviour, response delay, steady-state behaviour, and interaction
+between rotational control axes during PID tuning.
+
+
+\subsection{What it Enables}
+
+\begin{itemize}
+
+    \item Controlled multi-axis rotational testing
+
+    \item PID tuning under mechanically constrained conditions
+
+    \item Observation of roll, pitch, and yaw response where supported
+    by the proposed mechanism
+
+    \item Observation of control-response oscillations
+
+    \item Evaluation of transient and steady-state behaviour
+
+    \item Identification of overshoot and settling behaviour
+
+    \item Observation of coupling between rotational axes
+
+    \item Comparison of different PID parameters
+
+    \item Testing of flight-controller configuration changes
+
+    \item Indoor testing without unrestricted free-flight operation
+
+\end{itemize}
+
+
+\subsection{Why it is Needed}
+
+PID tuning during unrestricted free flight can introduce significant
+risk, particularly during early development stages.
+
+Incorrect control parameters may result in excessive oscillation,
+overshoot, unstable rotational behaviour, or loss of control.
+
+A mechanically constrained multi-axis rig provides a controlled
+environment in which control gains can be adjusted and evaluated
+repeatedly.
+
+The drone remains mechanically attached to the test structure while
+being allowed to rotate about the intended axes.
+
+This allows undesirable control behaviour to be identified before
+progressing to unrestricted flight testing.
+
+
+% ============================================================
+% REFERENCE IMAGES
+% ============================================================
+
+\begin{figure}[H]
+    \centering
+
+    \begin{subfigure}{0.38\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{manual.jpg}
+        \caption{PID tuning rig mounted on aluminum profile frame}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.38\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{Drone-Gimbal-Rig.jpg}
+        \caption{Multi-axis circular frame enabling constrained rotation}
+    \end{subfigure}
+
+    \caption{PID Tuning Rig for Multi-Axis Control Testing of Multirotor Drones}
+    \label{fig:pid_rig}
+
+\end{figure}
+
+\noindent\textbf{Demonstration:}\\
+\href{https://www.youtube.com/shorts/kx1H0nkKE_0}
+{PID Tuning Rig Demo Video}
+
+
+% ============================================================
+% 3. COMPONENT REQUIREMENTS
+% ============================================================
+
+\section{Component and Design Requirements}
+
+
+% ------------------------------------------------------------
+% 3.1 OUTER FRAME
+% ------------------------------------------------------------
+
+\subsection{Outer Structural Frame}
+
+\textbf{Primary Requirements:}
+
+\begin{itemize}
+
+    \item Aluminum T-slot extrusion profiles for the main outer structure
+
+    \item Suitable T-slot corner brackets or joining plates
+
+    \item T-nuts, bolts, washers, and locking hardware
+
+    \item Stable lower base structure
+
+    \item Structural cross-members for supporting the rotational assembly
+
+    \item Additional structural bracing where required
+
+    \item Suitable mounting points for the rotational mechanism
+
+\end{itemize}
+
+The candidate should select the appropriate T-slot extrusion size based
+on the overall dimensions, expected aircraft mass, dynamic loading,
+and required structural stiffness.
+
+The outer frame should remain sufficiently rigid during operation and
+should resist unwanted deflection, twisting, movement, and vibration.
+
+The frame should provide adequate clearance for the complete movement
+of the internal rotating assembly.
+
+
+% ------------------------------------------------------------
+% 3.2 MULTI-AXIS ROTATING STRUCTURE
+% ------------------------------------------------------------
+
+\subsection{Multi-Axis Rotating Structure}
+
+\textbf{Primary Requirements:}
+
+\begin{itemize}
+
+    \item Circular, gimbal-like, or equivalent rotating structure
+
+    \item Multiple rotational members where required by the selected
+    architecture
+
+    \item Suitable connection between nested or interconnected rotating
+    members
+
+    \item Sufficient structural rigidity
+
+    \item Adequate clearance between adjacent rotating members
+
+    \item Suitable connection to the outer T-slot structure
+
+    \item Appropriate fastening and retaining hardware
+
+\end{itemize}
+
+The rotating structure should provide the required rotational freedom
+while restricting unwanted translational movement.
+
+The candidate should determine the most appropriate geometry and
+number of rotational members based on the intended degrees of freedom.
+
+The rotating members should remain sufficiently rigid while minimizing
+unnecessary mass and rotational inertia.
+
+
+% ------------------------------------------------------------
+% 3.3 PIVOTS
+% ------------------------------------------------------------
+
+\subsection{Pivot and Rotational Joints}
+
+\textbf{Primary Requirements:}
+
+\begin{itemize}
+
+    \item Suitable pivot joints for the required rotational axes
+
+    \item Shaft, pin, bolt, or equivalent rotational member where required
+
+    \item Bearings or bushings where required by the selected design
+
+    \item Rigid support for each pivot point
+
+    \item Low-friction rotational movement
+
+    \item Minimal unwanted mechanical play
+
+    \item Secure retaining hardware
+
+    \item Mechanical travel limits where required
+
+\end{itemize}
+
+The candidate should select an appropriate pivot architecture for each
+rotational axis.
+
+Possible solutions may include:
+
+\begin{itemize}
+
+    \item Shaft-and-bearing arrangements
+
+    \item Supported pivot pins
+
+    \item Flanged bearing arrangements
+
+    \item Bushings
+
+    \item Shoulder-bolt joints for suitable low-load applications
+
+    \item Other appropriate rotational-joint arrangements
+
+\end{itemize}
+
+The exact bearing or bushing type should be selected based on the
+expected loads, rotational movement, friction requirements,
+manufacturability, and required service life.
+
+
+% ============================================================
+% 5. ASSIGNMENT TASK
+% ============================================================
+
+\section{Assignment Task}
+
+Candidates are required to design a
+\textbf{PID Tuning Rig for multirotor drones}
+based on the reference architecture and engineering requirements
+described in this document.
+
+The reference images should be treated as an indication of the intended
+function and general mechanical architecture rather than a design that
+must be copied exactly.
+
+Candidates are expected to develop their own practical engineering
+solution and justify major design decisions.
+
+
+\subsection{Design Requirements}
+
+The proposed design should:
+
+\begin{itemize}
+
+    \item Use a stable aluminum T-slot outer structure
+
+    \item Incorporate a suitable circular, gimbal-like, or equivalent
+    multi-axis rotating structure
+
+    \item Allow controlled rotational motion about the required axes
+
+    \item Restrict unwanted translational movement
+
+    \item Provide suitable pivot mechanisms
+
+    \item Securely mount the drone
+
+    \item Provide adequate propeller and structural clearance
+
+    \item Consider alignment of the aircraft centre of mass with the
+    rotational axes
+
+    \item Include appropriate mechanical travel limits
+
+    \item Consider rotational inertia
+
+    \item Consider structural loading and vibration
+
+    \item Consider cable routing during multi-axis movement
+
+    \item Provide provisions for angular measurement where required
+
+    \item Consider data acquisition where appropriate
+
+    \item Consider manufacturability and assembly
+
+    \item Consider maintenance and replacement of components
+
+    \item Incorporate suitable operational safety provisions
+
+\end{itemize}
+
+% ============================================================
+% 8. SUBMISSION
+% ============================================================
+
+\section{Submission Guidelines}
+
+\begin{itemize}
+
+    \item Ensure that the submission is complete and clearly presented
+    in PDF format.
+
+    \item The work must be entirely original and created by the candidate.
+
+    \item Candidates using Autodesk Fusion 360 are requested to submit
+    their design files in \textbf{.f3d} or \textbf{.f3z} format.
+
+    \item Candidates using other CAD tools such as SolidWorks, CATIA,
+    Creo, or similar software are requested to submit their models in
+    \textbf{STEP (.step / .stp)} format to ensure compatibility.
+
+    \item All submissions should include the complete CAD design files.
+
+    \item A PDF document explaining the design approach, component
+    selection, calculations, and major engineering decisions should
+    also be submitted.
+
+    \item The submitted CAD model should contain sufficient detail to
+    understand how the proposed system would be manufactured and assembled.
+
+    \item Any submission found to be copied or sourced from external
+    platforms will lead to disqualification and may result in a
+    restriction of up to six months from reapplying.
+
+\end{itemize}
+
+
+% ============================================================
+% FINAL NOTE
+% ============================================================
+
+\vspace{0.5cm}
+
+\noindent\rule{\textwidth}{0.4pt}
+
+\vspace{0.2cm}
+
+\noindent
+\textit{
+We value clarity of thought, engineering reasoning, effort,
+practicality, and originality over unnecessary complexity.
+}
+
+\end{document}
